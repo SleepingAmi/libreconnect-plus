@@ -1,0 +1,15 @@
+# Compiled binary and libraries 
+/target/
+
+# Backup files
+*~ 
+
+# IDE files
+*.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Other
+.DS_Store
